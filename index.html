@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Story Page</title>
+    <style>
+        :root {
+            --bg-deep: #0a0a0f;
+            --card-bg: #14141b;
+            --text-main: #e2e2e7;
+            --text-muted: #8a8a9a;
+            --accent: #6c7bff;
+            --border: #252530;
+            --shadow: 0 12px 40px rgba(0, 0, 0, 0.65);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: var(--bg-deep);
+            color: var(--text-main);
+            line-height: 1.75;
+            min-height: 100vh;
+            padding: 2rem 1rem;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+       
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+           
+        }
+
+        
+        body::after {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(180deg, rgba(10,10,15,0.8) 0%, rgba(10,10,15,0.92) 100%);
+            z-index: -1;
+        }
+
+        .story-wrapper {
+            max-width: 780px;
+            width: 100%;
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 2.5rem;
+            box-shadow: var(--shadow);
+            backdrop-filter: blur(4px);
+        }
+        
+        .cover-container {
+        width: 100%;
+        max-width: 900px;
+        margin: 2rem auto;     
+        margin-bottom: 2.5rem; 
+        padding: 0 1rem;
+        }
+
+        .cover-image {
+          width: 100%;
+          max-width: 100%;
+          height: auto;
+          display: block;
+          object-fit: contain; 
+          border-radius: 8px; 
+          box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .story-header {
+            margin-bottom: 2rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .story-header h1 {
+            font-size: 2.3rem;
+            font-weight: 600;
+            letter-spacing: -0.5px;
+            margin-bottom: 0.4rem;
+        }
+
+        .story-header h1 span {
+            color: var(--accent);
+        }
+
+        .subtitle {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+            font-style: italic;
+        }
+
+        .story-content p {
+            margin-top: 2.5rem;
+            margin-bottom: 1.6rem;
+            font-size: 1.08rem;
+        }
+
+        .story-content p:last-child {
+            margin-bottom: 0;
+        }
+
+        .story-footer {
+            margin-top: 2.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--bg-deep);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #333340;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--accent);
+        }
+
+        
+        ::selection {
+            background: rgba(108, 123, 255, 0.3);
+            color: #fff;
+        }
+
+        @media (max-width: 600px) {
+            body { padding: 1rem 0.8rem; }
+            .story-wrapper { padding: 1.6rem; border-radius: 14px; }
+            .story-header h1 { font-size: 1.9rem; }
+            .story-content p { font-size: 1rem; }
+        }
+        .download-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.4em;
+            white-space: nowrap;
+
+            padding: 0.4em 0.8em;
+            font-size: 0.85rem;
+            font-family: system-ui, -apple-system, sans-serif;
+            font-weight: 500;
+            line-height: 1.2;
+
+            color: #e2e4e9;
+            background: #1a1a1e;
+            border: 2px solid #3b82f6; /* 🔵 Blue border */
+            border-radius: 6px;
+
+            text-decoration: none;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            }
+
+
+            .download-btn:hover {
+            background: #2563eb;
+            color: #ffffff;
+            box-shadow: 0 0 12px rgba(59, 130, 246, 0.4);
+            }
+
+
+            .download-btn:focus-visible {
+            outline: 2px solid #93c5fd;
+            outline-offset: 3px;
+            }
+
+
+            .download-btn:active {
+            transform: scale(0.98);
+            }
+    </style>
+</head>
+<body>
+
+    <main class="story-wrapper">
+       <div class="cover-container">
+        <img src="./Picsart_26-05-17_18-38-41-638.jpg.jpeg" alt="Story Cover" class="cover-image">
+        
+        </div>
+        
+        
+        <section class="story-content">
+           
+                <p>I can do it – fast and painless – sitting on my room’s floor, staring at those pills,
+                trying to count them in the dark. I do not like my nails or my current book, and I
+                never write with good grammar. Sometimes I do, but then they assume I used AI.
+                So maybe I should learn no more, as if knowing basic grammar were a crime. What
+                would Shakespeare do? I am jealous that he lived and died without competing with
+                a machine. He could cry because men are allowed to cry nowadays, I guess. We
+                have gender equality, don’t we? We dress the same. We are equal in pants, shirts,
+                and almost in murder rates. </p>
+                
+                <p>To be a mother, you were born. Was I? Is there any other job I can do rather than
+                holding life inside my womb for almost a year? Anything? I swear I can take it.
+                Unavoidable pain so that life continues and we can have more children who feel
+                the same misery we felt. Yes, that is so encouraging to tell a woman. Anyway, why
+                would I do this? It all started when Alfredo died. I was ten when I watched
+                “Romeo’s Blue Skies”. I asked myself, why? Why he had to die, and why Romeo
+                married his sister instead of Angeletta? Is it fate? It is too realistic for a cartoon. It
+                made me question my existence from a young age. I used to like motherhood,
+                before acknowledging the process my body had to go through. Actually, before I
+                started feeling like I have to do it. </p>
+                
+                <p>It is fine. I will just buy things I do not even need tomorrow, and I will collect them
+                side by side with other things I bought just to fill how empty I feel. Now
+                everything is solved by coins. And no matter how much I work, it seems like the
+                world is revolving in a circle. If I wake up, I have to be hated just for existing.
+                Something no one is going to feel other than women. I don’t think anyone could
+                kill me, though, before I do it myself. For years, I did most of the “hate myself
+                because of my gender” better than any misogynist or a whole patriarchal system. </p>
+            
+                <p>I miss her. I still cannot understand how life works without her. She was in my
+                    place just months ago, and faster than I, she certainly made her decision. Now am I
+                    supposed to wake up for another day without her? I just heard alarm sirens. Is it
+                    war yet? I gave up on keeping up with the world’s news. They remind me every
+                    day that the world is collapsing and there is nothing we can do about it. As a
+                    human I should feel curious about new things, but I don’t. I lost my appetite for life
+                    and I really hate having a phobia of cats.
+                    I think I have made my decision. </p>
+
+                <p>Your heart stopped, and I will tell you what happened after. You missed your nail
+                    appointment, they had the set you wanted, but you were not there to see it. Your
+                    bookmark stood at the last page you read, and you did not know it was a happy
+                    ending. Your mother cried, asking God to forgive you. She could not tell which
+                    hurt her more, the fact that you were gone, or the thought of her child remaining in
+                    hell. Your father blamed himself, feeling that he should have protected you from
+                    the system, from himself. Your friend texted “where are you?” after you shared
+                    memes last night. She did not know you needed help. Your phone rested in peace
+                    for once, and your pillow felt cold. </p>
+
+                <p>The morning after you took your life, the professor took attendance and marked
+                    you as absent. He called your name commenting that your paper was too good, you
+                    wrote with good grammar but you never knew. Your sister could not believe it.
+                    Your brother was too young. Shakespeare is still the lucky one, but you had enough
+                    luck to be a human. The morning after you took your life, the world did not
+                    collapse. Peace? Maybe. The morning after you took your life, everything worked
+                    out but you never knew. </p>
+
+                <p>Now your mother wakes you up “why are you sleeping on the floor?” she asks.
+                    And you realize you fell asleep last night! </p>
+
+
+            <div>
+         <a href="./13_Reasons_Why (1).pdf" download class="download-btn">
+         Download PDF
+          </a>
+        </div>
+        </section>
+
+        <footer class="story-footer">
+             Author:<a href="https://www.instagram.com/rruubbbiiiii?igsh=MWhqZWVyajkxNDU0aQ==" target="_blank"  > <span style="color: #f77737;">Ruba</span> <img src="./download (5).png" alt="" width="15"></a>
+        </footer>
+    </main>
+
+</body>
+</html>
